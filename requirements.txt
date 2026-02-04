@@ -1,0 +1,8 @@
+aiogram>=3.4.1
+apscheduler>=3.10.4
+openpyxl>=3.1.2
+langchain>=0.2.16
+langchain-openai>=0.1.20
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+dateparser>=1.2.0
